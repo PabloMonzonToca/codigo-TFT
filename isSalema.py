@@ -25,7 +25,7 @@ def analizar_ficheros_txt(directorio):
 
 if __name__ == '__main__':
     if len(sys.argv) != 2:
-        print("Uso: python script.py <directorio_con_txt>")
+        print("Uso: python isSalema.py <directorio_con_txt>")
         sys.exit(1)
     
     carpeta = sys.argv[1]

@@ -12,7 +12,7 @@ def crear_estructura_directorios(base_dir):
     for ruta in rutas:
         os.makedirs(ruta, exist_ok=True)
 
-def mover_datos(imagenes_dir, coordenadas_dir, dataset_dir, ratio_entrenamiento=0.7):
+def mover_datos(imagenes_dir, coordenadas_dir, dataset_dir, ratio_entrenamiento=0.9):
     crear_estructura_directorios(dataset_dir)
     # Obtener archivos válidos con el mismo nombre base
     imagenes = [f for f in os.listdir(imagenes_dir) if f.endswith('.jpg')]

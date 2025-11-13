@@ -27,8 +27,8 @@ def mover_archivos(origen, patron, destino):
 
 if __name__ == "__main__":
     if len(sys.argv) != 4:
-        print("Uso: python mover_archivos.py <carpeta_origen> <patron_archivo> <carpeta_destino>")
-        print('Ejemplo: python mover_archivos.py "C:\\origen" "00003_02600_*.txt" "C:\\destino"')
+        print("Uso: python moveSalemas.py <carpeta_origen> <patron_archivo> <carpeta_destino>")
+        print('Ejemplo: python moveSalemas.py "C:\\origen" "00003_02600_*.txt" "C:\\destino"')
         sys.exit(1)
 
     carpeta_origen = sys.argv[1]
